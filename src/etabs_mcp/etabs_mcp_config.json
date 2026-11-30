@@ -1,0 +1,6 @@
+{
+  "etabs_executable_path": "C:\\Program Files\\Computers and Structures\\ETABS 23\\ETABS.exe",
+  "default_units": "kN_m_C",
+  "auto_connect_on_startup": true,
+  "logging_level": "INFO"
+}
